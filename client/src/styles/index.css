@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-mesh-1: rgba(0, 229, 255, 0.04);
+    --bg-mesh-2: rgba(99, 102, 241, 0.04);
+  }
+
+  body {
+    background-color: #05070D;
+    color: #F5F7FA;
+    font-family: 'Inter', sans-serif;
+    background-image: 
+      radial-gradient(circle at 15% 15%, var(--bg-mesh-1) 0%, transparent 40%),
+      radial-gradient(circle at 85% 85%, var(--bg-mesh-2) 0%, transparent 40%),
+      linear-gradient(to right, rgba(26, 32, 50, 0.25) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(26, 32, 50, 0.25) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+  }
+}
+
+/* Glassmorphism primitives */
+.sentinel-glass {
+  background: rgba(17, 22, 36, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(26, 32, 50, 0.7);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.sentinel-glass-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sentinel-glass-hover:hover {
+  border-color: rgba(0, 229, 255, 0.4);
+  box-shadow: 0 0 35px -5px rgba(0, 229, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Shimmer Loading Skeleton Animation */
+.shimmer-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(26, 32, 50, 0.4) 0%,
+    rgba(42, 51, 72, 0.8) 50%,
+    rgba(26, 32, 50, 0.4) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s infinite linear;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Custom laser scanline line */
+.laser-scanline {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 229, 255, 0) 0%,
+    rgba(0, 229, 255, 0.6) 80%,
+    rgba(0, 229, 255, 1) 100%
+  );
+  box-shadow: 0 0 15px #00E5FF, 0 0 30px #00E5FF;
+}
+
+/* Print CSS optimization for Inspection Reports */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print, nav, sidebar, header, button {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .sentinel-glass {
+    background: #ffffff !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    color: #000000 !important;
+  }
+}

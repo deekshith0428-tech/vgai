@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.pnpm-store/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+**/server/.env
+**/client/.env
+
+# Build outputs & temporary test scripts
+dist/
+**/dist/
+build/
+*.log
+server/test-connection.js
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
