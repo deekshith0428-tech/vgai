@@ -176,3 +176,20 @@ npm run dev
 - **Real-Time Video Stream Inspection**: Connect RTSP CCTV camera feeds for continuous live workplace safety monitoring.
 - **Multi-Tenant Organization Workspaces**: Support enterprise multi-facility organization boundaries and team roles (EHS Director, Site Supervisor, Field Auditor).
 - **Automated Webhook & Slack/Email Alerts**: Dispatch automated high-risk alert webhooks directly to site safety team Slack channels.
+
+---
+
+## Live Demo
+
+Try VisionGuard AI live: https://vgai-mu.vercel.app
+
+## Hackathon Project
+
+VisionGuard AI was built as a hackathon project - an AI-powered workplace safety and visual intelligence platform that uses Google Gemini Vision to audit PPE compliance from site photos and generate structured OSHA-style risk reports.
+
+## Team
+
+Built by the hackathon team:
+
+- Deekshith (deekshith0428-tech)
+- Rishi Tej (ellururishitej-cpu)
